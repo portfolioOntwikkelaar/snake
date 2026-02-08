@@ -1,0 +1,26 @@
+# Binaries
+*.exe
+*.out
+*.app
+
+# Build folders
+/bin/
+/build/
+/dist/
+
+# Go workspace
+/pkg/
+/vendor/
+
+# Go test cache
+*.test
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
